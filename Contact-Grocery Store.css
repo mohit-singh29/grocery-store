@@ -1,0 +1,356 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    position: relative;
+}
+html{
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+nav{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    gap: 355px;
+    background-color: white;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    font-Family: "Lato", Sans-Serif;
+}
+.logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+     margin-left: 195px;
+}
+.logo img:hover{
+    cursor: pointer;
+}
+.left h2:hover{
+    color: #f06856;
+    cursor: pointer;
+}
+.icon2:hover{
+    color: #f06856;
+    fill: #f06856;
+}
+.backround-text button:hover{
+    background-color: #007b50;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+.right .tabs{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    position: relative;
+}
+.contact-drpdwn{
+    position: absolute;
+    width: 170px;
+    top: 10px;
+    right: 40px;
+    background-color: #fff;
+    box-shadow: 0px 6px 10px 3px rgba(0, 41, 112, .15);
+    border-radius: 4px;
+    opacity: 0;
+    list-style: none;
+    padding: 12px 12px;
+    cursor: pointer;
+}
+
+.dwndrop-rec:hover .contact-drpdwn{
+    opacity: 1;
+    transform: translateY(20px);
+    transition: all 0.3s;
+}
+.arrow{
+    position: absolute;
+    right: 27.2%;
+    top: 7px;
+}
+.tabs li a:hover{
+    color: #f06856;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.tabs a{
+    text-decoration: none;
+    color: #333333;
+}
+.tabs li:hover{
+    color: #f06856;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.active a{
+    color: #f06856;
+}
+.icon1{
+    position: absolute;
+       right: -35px;
+    top: -2px;
+}
+.icon2{
+    position: absolute;
+    right: -60px;
+}
+.backround{
+    background-image: url(https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2022/04/brooke-lark-08bOYnH_r_E-unsplash-1.jpg);
+     width: 100%;
+    height: 700px;
+    background-repeat: no-repeat;
+    background-size: cover;
+   
+}
+.backround-text{
+     padding: 250px 0 100px 200px;
+}
+.backround-text span{
+    color: #007b50;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.02px;
+    
+}
+.backround-text h1{
+    font-Family: Montserrat, Sans-Serif;
+    font-Size: 64px;
+    font-weight: 600;
+    line-Height: 1.2em;
+    margin-top: 10px;
+}
+.backround-text p{
+    font-size: 22px;
+    margin-top: 20px;
+    line-height: 30px;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 80px;
+}
+.child-2 p{
+    font-family: 'Lato', sans-serif;
+    color: #261f1f; 
+    line-height: 25px;
+    margin-top: 15px; 
+    margin-bottom: 25px;
+}
+.child-2 h3{
+    font-size: 32px;
+    color: #261f1f;  
+}
+form input{
+    width: 100%;
+    height: 55px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    border: 1px solid #F3F3F3;
+    margin-top: 10px;
+    padding-left: 10px;
+}
+textarea{
+    width: 100%;
+    height: 150px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    border: 1px solid #F3F3F3;
+    margin-top: 10px;
+    padding-left: 10px;
+}
+form button{
+    width: 100%;
+    background-color:#f06856;
+    padding: 20px 50px;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-size: 18px;
+}
+
+form button:hover{
+    background-color: transparent;
+    border: 1px solid gray;
+    cursor: pointer;
+    transition: all 0.5s;
+    color: #000;
+}
+.main1{
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    padding: 120px 0 80px 0;
+}
+.main1 p{
+    font-family: 'Lato', sans-serif;
+    color: #333333;
+    margin-bottom: 5px;
+}
+.main1 h3{
+    margin-bottom: 20px;
+}
+.main8{
+    width: 100%;
+    height: max-content;
+    background-color: #ffffff;
+     padding-block: 120px;
+}
+
+.main8-1{
+    background-image: url(https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2022/04/Group-9696.jpg);
+    width: 75%;
+    height: 460px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: auto;
+   
+}
+.text2{
+    text-align: center;
+    padding-top: 100px;
+    
+}
+.text2 span{
+    color: #007b50;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02px;
+    font-family: 'Lato', sans-serif;
+}
+.text2 h2{
+    font-size: 48px;
+    font-weight: 300;
+    margin-top: 10px;
+    font-family: 'Montserrat', sans-serif;
+    
+}
+.text2 p{
+    font-size: 22px;
+    margin-top: 20px;
+}
+.btn2 button{
+    padding: 20px 50px;
+    background-color: #f06856;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    color: white;
+}
+.btn2{
+    text-align: center;
+    margin-top: 80px;
+    padding-bottom: 100px;
+}
+.btn2 button:hover{
+    background-color: #007b50;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+footer{
+    width: 100%;
+    height: max-content;
+    background-color: #007b50;
+    color: #ffffff;
+}
+.main9{
+    width: max-content;
+    display: flex;
+    margin: auto;
+    gap: 150px;
+    text-align: center;
+    padding: 40px;
+    border-bottom: 0.2px solid #7A7A7A;
+    
+}
+.icon3 h3{
+    color: white;
+    font-size: 18px;
+    padding-top: 20px;
+}
+.icon3 p{
+    color: white;
+    padding-top: 10px;
+}
+.footer-middle{
+    width: max-content;
+    display: flex;
+    margin: auto;
+    gap: 80px;
+    padding-block: 80px;
+    border-bottom: 0.2px solid #7A7A7A;
+}
+.footer-middle2{
+    width: 450px;
+}
+.contact{
+    display: flex;
+    gap: 40px;
+    font-size: 14px;
+    align-items: center;
+   margin-top: 40px;
+}
+.contact p:hover{
+    color:#f06856;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.contact svg:hover{
+    color:#f06856;
+    fill: #f06856;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.contact1{
+    padding-top: 15px;
+    align-items: center; 
+}
+.contact1 svg:hover{
+    fill: #f06856;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.rishi-icon{
+   fill: #ffffff;
+}
+.footer-tabs ul{
+    list-style: none;
+    line-height: 40px;
+
+}
+.footer-tabs li:hover{
+    color: #f06856;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+.footer-middle2 p{
+line-height: 30px;
+padding-top: 20px;
+}
+.footer-tabs{
+    list-style: none;
+    line-height: 40px;
+}
+.size{
+    font-size: 20px;
+    font-weight: 900;
+    font-family: 'Montserrat', sans-serif;
+}
+.end{
+    display: flex;
+    justify-content: center;
+    gap: 31%;
+    padding-block: 40px;
+}
+.end-right ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}

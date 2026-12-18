@@ -1,0 +1,1195 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    position: relative;
+    width: 100%;
+}
+html{
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+nav{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    gap: 355px;
+    background-color: white;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    font-Family: "Lato", Sans-Serif;
+}
+.logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-left: 195px;
+}
+.logo img:hover{
+    cursor: pointer;
+}
+.left h2:hover{
+    color: #f06856;
+    cursor: pointer;
+}
+.icon2:hover{
+    color: #f06856;
+    fill: #f06856;
+}
+.backround-text button:hover{
+    background-color: #007b50;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+.right .tabs{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    position: relative;
+    top: 0px;
+} 
+.contact-drpdwn{
+    position: absolute;
+    width: 170px;
+    top: 20px;
+    right: 40px;
+    background-color: #fff;
+    box-shadow: 0px 6px 10px -6px rgba(0, 41, 112, .15);
+    border-radius: 4px;
+    opacity: 0;
+    list-style: none;
+    padding: 12px 12px;
+    cursor: pointer;
+}
+
+.dwndrop-rec:hover .contact-drpdwn{
+    opacity: 1;
+    transform: translateY(10px);
+    transition: all 0.3s;
+}
+.doller-drpdwn{
+    position: absolute;
+    width: 290px;
+    height: 70px;
+    top: 40px;
+    right: -40px;
+    background-color: #fff;
+    box-shadow: 0px 6px 10px -6px rgba(0, 41, 112, .15);
+    border-radius: 4px;
+    opacity: 0;
+    list-style: none;
+    padding: 22px 20px;
+    cursor: pointer;
+}
+
+.dwndrop-rec:hover .doller-drpdwn{
+    opacity: 1;
+    transform: translateY(10px);
+    transition: all 0.3s;
+}
+.arrow{
+    position: absolute;
+    right: -20px;
+    top: 7px;
+}
+
+.tabs a{
+    text-decoration: none;
+    color: #333333;
+    position: relative;
+}
+.tabs li a:hover{
+    color: #f06856;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.active a{
+    color: #f06856;
+}
+.icon1{
+    position: absolute;
+    right: -35px;
+    top: -2px;
+}
+.icon2{
+    position: absolute;
+    right: -60px;
+}
+
+.backround{
+    background-image: url(https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2022/04/brooke-lark-08bOYnH_r_E-unsplash-1.jpg);
+    width: 100%;
+    height: max-content;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-bottom: 30px;
+    margin-top: 80px;
+}
+.backround-text{
+     padding: 120px 0 100px 190px;
+}
+.backround-text span{
+    color: #007b50;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.02px;
+    
+}
+.backround-text h2{
+    font-Family: "Montserrat", Sans-Serif;
+    font-Size: 48px;
+    line-Height: 1.2em;
+    font-Weight: 300;
+    margin-top: 10px;
+    width: 400px;
+}
+.backround-text p{
+    font-size: 22px;
+    margin-top: 20px;
+    line-height: 30px;
+    font-Family: "Lato", Sans-Serif;
+}
+.backround-text button{
+   color: #ffffff;
+   font-size: 18px;
+   font-family: "Lato",sans-serif;
+   background: #f06856;
+   padding: 22px 55px;
+   border: none;
+   border-radius: 30px;
+   margin-top: 50px;
+
+}
+.main1{
+    width: 77%;
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    gap: 30px;
+    padding-block: 120px;
+
+}
+.card{
+    display: flex;
+    gap: 15px;
+    width: 270px; 
+}
+.card h2{
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: #261f1f;
+
+}
+.card p{
+    font-family: "Lato",sans-serif;
+    color: #333333;
+    font-size: 16px;
+    line-height: 27px;
+}
+.main-2{
+    width: 100%;
+    background-color: #f2f6f7;
+    position: relative;
+}
+
+.m{
+    width: 78%;
+    margin: auto;
+    overflow: hidden; 
+}
+.btnleft{
+    border: none;
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    align-items: center;
+    border-radius: 50px;
+    position: absolute;
+    top: 65%;
+    left: 70px;
+}
+.btnright{
+    border: none;
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    align-items: center;
+    border-radius: 50px;
+    position: absolute;
+    top: 65%;
+    right: 70px;
+}
+
+.o{
+    position: relative;
+    margin: auto;
+    overflow: hidden; 
+}
+.btn-0{
+    border: none;
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    align-items: center;
+    border-radius: 50px;
+    position: absolute;
+    top: 45%;
+    left: 70px;
+}
+.btn-1{
+    border: none;
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    align-items: center;
+    border-radius: 50px;
+    position: absolute;
+    top: 45%;
+    right: 70px;
+}
+
+.main2{
+    display: flex;
+    gap: 30px;
+    padding-top: 80px;
+    overflow-x: auto;
+    scroll-behavior:smooth;
+   
+}
+
+
+.main2::-webkit-scrollbar{
+    display: none;
+}
+
+.text1{
+    text-align: center;
+    background-color: #f2f6f7;
+    padding-top: 120px;
+}
+.text1 span{
+   color: #007b50;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02px;
+}
+.text1 h2{
+    font-size: 48px;
+    font-weight: 300;
+    margin-top: 10px;
+    font-family: 'Lato', sans-serif;
+    
+}
+.text1 p{
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.cards{
+    width: 100%;
+    background-color: #ffffff;
+    position: relative;
+    box-shadow: 0px 7px 15px -13px gray;
+    border-radius: 16px;
+}
+.cards img{
+    height: 263px;
+    width: 270px;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+.cards h3{
+    color: #AAAAAA;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    margin-bottom: 4px;
+}
+.cards p{
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1em; 
+}
+.card-text{
+    padding: 24px;
+    
+}
+.backround-icon-color{
+    background-color:#ef6755;
+    padding: 9px 10px 3px 10px;
+    border-radius: 50px;
+}
+.backround-icon-color1{
+    background-color: white;
+   padding: 10px 10px 5px ;
+   border-radius: 50px;
+   box-shadow: 0px 7px 15px -13px gray;
+}
+.shoping span{
+    opacity: 0;
+}
+.shoping{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    position: absolute;
+    bottom: 135px;
+    left: 48px;
+}
+.cards:hover .shoping span{
+    opacity: 1;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    
+}
+
+.card-text p{
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+.doller{
+    color: #878787;
+    font-size: 16px;
+    font-family: 'Lato', sans-serif;
+    margin-right: 5px;
+    
+}
+.dollr{
+    color: #007b50;
+    font-size: 24px;
+    font-family: 'Lato', sans-serif;
+}
+.btn-first button{
+    background-color:#f06856;
+    padding: 20px 50px;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-size: 18px;
+}
+.btn-first{
+    width: 100%;
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 100px;
+    background-color: #f2f6f7;
+}
+.btn-first button:hover{
+    background-color: #007b50;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+.text2{
+    text-align: center;
+    padding-top: 100px;
+    
+}
+.text2 span{
+    color: #007b50;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02px;
+    font-family: 'Lato', sans-serif;
+}
+.text2 h2{
+    font-size: 48px;
+    font-weight: 300;
+    margin-top: 10px;
+    font-family: 'Montserrat', sans-serif;
+    
+}
+.text2 p{
+    font-size: 22px;
+    margin-top: 20px;
+}
+main{
+    width: max-content;
+    display: grid;
+    margin: auto;
+    grid-template-rows: 180.34px 180.34px 180.34px;
+    grid-template-columns: 555px 262.5px 262.5px;
+    grid-gap: 30px;
+    margin-top: 50px;
+}
+
+.child1{
+   grid-row-start: 1;
+   grid-row-end: 3;
+   position: relative;
+}
+.child1 :hover{
+    cursor: pointer;
+}
+
+
+.child1 p{
+    padding: 8px 16px;
+    font-size: 19px;
+    position: absolute;
+    bottom: -140.5px;
+    background-color: white;
+}
+.child2{
+     position: relative;
+}
+.child2 :hover{
+    cursor: pointer;
+}
+.child2 p{
+    padding: 8px 16px;
+    font-size: 19px;
+    position: absolute;
+    bottom: 0px;
+    background-color: white;
+}
+.child3{
+     position: relative;
+}
+.child3 :hover{
+    cursor: pointer;
+}
+.child3 p{
+    padding: 8px 16px;
+    font-size: 19px;
+    position: absolute;
+     bottom: 0px;
+    background-color: white;
+}
+.child4{
+     position: relative;
+}
+.child4 :hover{
+    cursor: pointer;
+}
+.child4 p{
+    padding: 8px 16px;
+    font-size: 19px;
+    position: absolute;
+    bottom: -1px;
+    background-color: white;
+}
+.child4{
+    height: 311.58px;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+.main4{
+    background-image: url(https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2022/04/Group-9688.jpg);
+    width: 100%;
+    height: max-content;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.s{
+    position: relative;
+    margin: auto;
+    overflow: hidden;
+}
+.btnleft1{
+    border: none;
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    align-items: center;
+    border-radius: 50px;
+    position: absolute;
+    top: 65%;
+    left: 20%;
+}
+.btnright1{
+    border: none;
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    align-items: center;
+    border-radius: 50px;
+    position: absolute;
+    top: 65%;
+    right: 20%;
+}
+.slider{
+    padding-top: 80px;
+    margin: auto;
+    overflow: hidden;
+    width: 50%;
+}
+.slides{
+    display: flex;
+    /* overflow: hidden; */
+    transition: 0.5s;
+    overflow-x: auto;
+    scroll-behavior:smooth;
+    margin: auto;
+    /* width: 100%; */
+}
+.slides::-webkit-scrollbar{
+    display: none;
+}
+.slide{
+    width: 100%;
+    text-align: center;
+    margin: auto;
+    flex-shrink: 0;
+}
+.slide p{
+    font-size: 20px;
+    padding-bottom: 24px;
+    line-height: 38px;
+}
+.slide h4{
+    padding-bottom: 15px;
+}
+.mini-pic{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+/* input{
+    display: none;
+}
+#s1:checked ~ .slides {
+    transform: translateX(0%);
+}
+#s2:checked ~ .slides {
+    transform: translateX(-100%);
+}
+#s3:checked ~ .slides {
+    transform: translateX(-200%);
+}
+.navigation label{
+    cursor: pointer;
+    margin: 3px;
+}
+.navigation{
+    width: 100%;
+    margin-top: 10px;
+    text-align: center;
+} */
+.btn2 button{
+    padding: 20px 50px;
+    background-color: #f06856;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    color: white;
+}
+.btn2{
+    text-align: center;
+    margin-top: 80px;
+    padding-bottom: 100px;
+}
+.btn2 button:hover{
+    background-color: #007b50;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.main5{
+    width: 78%;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    padding-top: 80px;
+    overflow-x: auto;
+    scroll-behavior:smooth;
+}
+.main5::-webkit-scrollbar{
+    display: none;
+}
+.btn-same button{
+    background-color:#f06856;
+    padding: 20px 50px;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-size: 18px;
+}
+.btn-same{
+    width: 100%;
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 100px;
+
+}
+.btn-same button:hover{
+    background-color: #007b50;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.main6{
+    background-image: url(https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2022/04/Group-9727.jpg);
+    width: 100%;
+    height: max-content;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-bottom: 80px;
+   
+}
+.text3{
+    padding-top: 100px;
+    padding-left: 180px;
+    
+}
+.text3 span{
+    color: #007b50;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02px;
+    font-family: 'Lato', sans-serif;
+}
+.text3 h2{
+    font-size: 48px;
+    font-weight: 300;
+    margin-top: 10px;
+    font-family: 'Montserrat', sans-serif;
+    
+}
+.text3 p{
+    font-size: 22px;
+    margin-top: 20px;
+}
+.main06{
+    display: flex;
+    gap: 20px;
+    width:max-content;
+    height: max-content;
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.main06 h3{
+font-size: 18px;
+padding-bottom: 5px;
+
+}
+.main06 p{
+    line-height: 30px;
+
+}
+.main6-2{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding-top: 50px;
+}
+.main7{
+    background-image: url(https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2022/04/Group-9692.jpg);
+    width: 100%;
+    height: max-content;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    padding-block: 120px;
+    text-align: center;
+
+}
+.main7 h2{
+    font-size: 64px;
+    color: white;
+}
+.main7 p{
+    color: #ffffffb3;
+    padding-top: 10px;
+}
+.main8{
+    width: 100%;
+    height: max-content;
+    background-color: #ffffff;
+     padding-block: 120px;
+}
+.main8-1{
+    background-image: url(https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2022/04/Group-9696.jpg);
+    width: 75%;
+    height: 460px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: auto;
+   
+}
+footer{
+    width: 100%;
+    height: max-content;
+    background-color: #007b50;
+    color: #ffffff;
+}
+.main9{
+    width: max-content;
+    display: flex;
+    margin: auto;
+    gap: 150px;
+    text-align: center;
+    padding: 40px;
+    border-bottom: 0.2px solid #7A7A7A;
+    
+}
+.icon3 h3{
+    color: white;
+    font-size: 18px;
+    padding-top: 20px;
+}
+.icon3 p{
+    color: white;
+    padding-top: 10px;
+}
+.footer-middle{
+    width: max-content;
+    display: flex;
+    margin: auto;
+    gap: 80px;
+    padding-block: 80px;
+    border-bottom: 0.2px solid #7A7A7A;
+}
+.footer-middle2{
+    width: 450px;
+}
+.contact{
+    display: flex;
+    gap: 40px;
+    font-size: 14px;
+    align-items: center;
+   margin-top: 40px;
+}
+.contact p:hover{
+    color:#f06856;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.contact svg:hover{
+    color:#f06856;
+    fill: #f06856;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.contact1{
+    padding-top: 15px;
+    align-items: center; 
+}
+.contact1 svg:hover{
+    fill: #f06856;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.rishi-icon{
+   fill: #ffffff;
+}
+.footer-tabs ul{
+    list-style: none;
+    line-height: 40px;
+
+}
+.footer-tabs li:hover{
+    color: #f06856;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+.footer-middle2 p{
+line-height: 30px;
+padding-top: 20px;
+}
+.footer-tabs{
+    list-style: none;
+    line-height: 40px;
+
+}
+
+.size{
+    font-size: 20px;
+    font-weight: 900;
+    font-family: 'Montserrat', sans-serif;
+}
+.end{
+    display: flex;
+    justify-content: center;
+    gap: 31%;
+    padding-block: 40px;
+}
+.end-right ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+
+#menu{
+     display: none;  
+}
+.toggle{
+    display: none; 
+    font-size: 30px;
+    cursor: pointer;   
+    color: #f06856;  
+}
+.close{
+     display: none; 
+    font-size: 35px;
+    cursor: pointer;
+}
+#menu:checked + .toggle .open{
+     display: none; 
+}
+#menu:checked + .toggle .close{
+    display: inline;
+    
+}
+#menu:checked ~ .tabs {
+    right:0;
+}
+
+
+@media (max-width:600px) {
+    .toggle{
+        display: block;
+        color: #f06856; 
+    }
+    .close{
+        position: fixed;
+        top: 5px;
+.right .tabs{
+        position: fixed;
+        top: 0px;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: #ffffff;
+        color: #f2f6f7;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s;
+        gap: 50px;
+        margin-right: 0;
+        
+    } 
+nav{
+        gap: 290px;
+    }
+.logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-left: 20px;
+}
+.menu-icon{
+    position: absolute;
+    top: 5px;
+    right:8px
+}
+.backround{
+    background-image: url(https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2022/04/brooke-lark-08bOYnH_r_E-unsplash-1.jpg);
+    background-repeat: no-repeat;
+    background-size: unset;
+    height: 450px;
+    background-position: center;
+   
+}
+.backround-text{
+     padding: 50px 0 100px 20px;
+}
+
+.backround-text h2{
+    font-Size: 40px;
+    margin-top: 20px;
+}
+.backround-text p{
+    font-size: 19px;
+    margin-top: 20px;
+    line-height: 30px;
+}
+
+.main1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding-block: 50px ;
+    text-align: center;
+    align-items: center;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+.card img{
+    margin: auto;
+}
+.main2{
+     overflow-x: auto;
+     width: 100%;
+     height: max-content;
+     padding-top: 80px;
+    
+} 
+
+.cards{
+    width: 80%;
+    background-color: #ffffff;
+    scroll-snap-align: center;
+    flex-shrink: 0;
+}
+.cards img{
+    width: 100%;
+    height: max-content;
+}
+.btn2 {
+    margin-top: 60px;
+    padding-bottom: 80px;
+}
+
+/* ******************* scroll button */
+.btnleft{
+    display: none;
+    z-index: 10;
+}
+.btnright{
+    display: none;
+}
+.btn-0{
+    display: none;
+}
+.btn-1{
+    display: none;
+}
+/* ******************    end  *******************/
+.text1{
+    padding-top: 60px;
+}
+
+.text1 h2{
+    font-size: 40px;
+    font-family: 'Montserrat', sans-serif;
+}
+.text1 p{
+    font-size: 18px;
+    margin-top: 20px;
+}
+main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-inline: 15px;
+    padding-bottom: 80px;
+}
+
+.text2 p{
+    font-size: 15px;
+    white-space: nowrap;
+    
+}
+.text2 h2{
+    font-size: 38px;
+}
+
+.slide p{
+    font-size: 15px;
+    padding-bottom: 24px;
+    line-height: 30px;
+    white-space: nowrap;
+}
+.slider{
+    width: 100%;
+}
+
+.btnleft1{
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    top: 70%;
+    left: 10%;
+}
+.btnright1{
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    top: 70%;
+    right: 10%;
+}
+
+
+.mini-pic{
+    margin-top: 20px;
+}
+.main6{
+    padding-bottom: 10px;
+   
+}
+.text3{
+    padding-top: 60px;
+    padding-left: 20px; 
+}
+
+.text3 h2{
+    font-size: 38px;
+}
+.text3 p{
+    font-size: 17px;
+    margin-top: 10px;
+    white-space: nowrap;
+}
+.main06{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 16px;
+    align-items: normal;
+    margin-bottom: 20px;
+}
+.btn-first{
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
+.btn-same{
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
+.main06 p{
+    line-height: 28px;
+
+}
+.main6-2{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 50px;
+    padding: 50px;
+}
+.main7{
+   
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 80px;
+    padding-block: 60px;
+}
+.main7 h2{
+    font-size: 35px;
+    color: white;
+}
+.main8{
+    width: 100%;
+    height: max-content;
+    background-color: #ffffff;
+     padding-block: 60px;
+}
+.main8-1{
+    background-image: url(https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2022/04/Group-9696.jpg);
+    width: 100%;
+    height: max-content;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 16px;
+}
+.main8-1 .text2{
+    text-align: center;
+    padding-top: 40px;
+    
+}
+
+.main8-1 .text2 h2{
+    font-size: 33px;
+    white-space: nowrap;
+    
+}
+.main8-1 .text2 p{
+    font-size: 17px;
+    margin-top: 20px;
+}
+
+.main8-1 .btn2{
+    text-align: center;
+    margin-top: 50px;
+    padding-bottom: 70px;
+
+}
+footer{
+    width: 100%;
+    height: max-content;
+    background-color: #007b50;
+    color: #ffffff;
+}
+.main9{
+    width: max-content;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    gap: 50px;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 0.2px solid #7A7A7A;
+    
+}
+.icon3 h3{
+    color: white;
+    font-size: 18px;
+    padding-top: 20px;
+}
+.icon3 p{
+    color: white;
+    padding-top: 10px;
+}
+.footer-middle{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    gap: 30px;
+    padding-top: 80px;
+    border-bottom: 0.2px solid #7A7A7A;
+}
+.footer-middle2{
+    width: 550px;
+}
+.contact{
+    display: flex;
+    gap: 40px;
+    font-size: 14px;
+    align-items: center;
+   margin-top: 40px;
+}
+.size{
+    font-size: 20px;
+    font-weight: 900;
+    font-family: 'Montserrat', sans-serif;
+}
+.end{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    padding-block: 20px;
+    padding-inline: 10px;
+}
+.end-right ul{
+    display: flex;
+    justify-content: right;
+    list-style: none;
+    gap: 30px;
+}
+
+
+
+
+}
+    

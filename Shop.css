@@ -1,0 +1,348 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    position: relative;
+}
+
+html{
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+nav{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    gap: 355px;
+    background-color: white;
+    z-index: 1;
+    font-Family: "Lato", Sans-Serif;
+     position: fixed;
+    top: 0;
+}
+.logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-left: 195px;
+}
+.logo img:hover{
+    cursor: pointer;
+}
+.left h2:hover{
+    color: #f06856;
+    cursor: pointer;
+}
+.icon2:hover{
+    color: #f06856;
+    fill: #f06856;
+}
+.right .tabs{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    position: relative;
+}
+.contact-drpdwn{
+    position: absolute;
+    width: 170px;
+    top: 10px;
+    right: 40px;
+    background-color: #fff;
+    box-shadow: 0px 6px 10px 3px rgba(0, 41, 112, .15);
+    border-radius: 4px;
+    opacity: 0;
+    list-style: none;
+    padding: 12px 12px;
+    cursor: pointer;
+}
+
+.dwndrop-rec:hover .contact-drpdwn{
+    opacity: 1;
+    transform: translateY(20px);
+    transition: all 0.3s;
+}
+.arrow{
+    position: absolute;
+    right: 27.2%;
+    top: 7px;
+}
+.tabs li a:hover{
+    color: #f06856;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.tabs a{
+    text-decoration: none;
+    color: #333333;
+}
+.tabs li:hover{
+    color: #f06856;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.active a{
+    color: #f06856;
+}
+.icon1{
+    position: absolute;
+       right: -35px;
+    top: -2px;
+}
+.icon2{
+    position: absolute;
+    right: -60px;
+}
+header{
+    position: relative;
+    
+}
+.main{
+    width: 100%;
+    height: max-content;
+    background-color: #f2f6f7;
+    padding: 20px 0 10px 0;
+    position: absolute;
+    top: 80px;
+}
+.main h2{
+    color: #000;
+    text-align: center;
+    font-Family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+    font-Weight: 600;
+    font-Size: 40px;
+}
+.main1{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    gap: 28%;
+    padding-top: 100px;
+    align-items: center;
+}
+
+.main2{
+    width: 100%;
+    height: max-content;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding-top: 50px;
+}
+.main3{
+    width: 77%;
+    margin: auto;
+    height: max-content;
+    display: flex;
+    justify-content: left;
+    gap: 30px;
+    padding-top: 50px;
+    padding-bottom: 80px;
+}
+
+.cards{
+    width: 263px;
+    height: 270px;
+    background-color: #ffffff;
+    border-radius: 16px;
+}
+.text1{
+    text-align: center;
+    background-color: #f2f6f7;
+    padding-top: 120px;
+}
+.text1 span{
+   color: #007b50;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02px;
+}
+.text1 h2{
+    font-size: 48px;
+    font-weight: 300;
+    margin-top: 10px;
+    font-family: 'Lato', sans-serif;
+    
+}
+.text1 p{
+    font-size: 22px;
+    margin-top: 20px;
+}
+.cards{
+    width: max-content;
+    height: max-content;
+    text-align: center;
+     box-shadow: 1px 7px 15px -13px gray;
+   
+}
+.cards img{
+    border-top-left-radius: 16px;
+   border-top-right-radius: 16px;
+
+}
+.cards h3{
+    color: #261f1f;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    margin-bottom: 4px;
+}
+.cards p{
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1em;
+    
+}
+.card-text{
+    padding: 24px;
+    
+}
+.card-text p{
+    font-size: 12px;
+    margin-bottom: 8px;
+    font-family: 'Lato', sans-serif;
+    color: #333333;
+}
+.doller{
+    color: #878787;
+    font-size: 16px;
+    font-family: 'Lato', sans-serif;
+    margin-right: 5px;
+    
+}
+.dollr{
+    color: #333333;
+    font-size: 20px;
+    font-family: 'Lato', sans-serif;
+}
+.btn1 button{
+    background-color:#EF6755;
+    padding: 15px 34px;
+    border: none;
+    color: white;
+    font-size: 11px;
+    border-radius: 4px;
+}
+.btn1{
+    margin-block: 20px;
+}
+.btn2 button{
+    background-color:#E9E6ED;
+    padding: 9.888px 16px;
+    border: none;
+    color: #515151;
+    font-weight: 700;
+    font-size: 16px;
+    font-family: 'Lato', sans-serif;
+    margin-top: 16px;
+    border-radius: 4px;
+}
+.btn2{
+    margin-block: 20px;
+}
+footer{
+    width: 100%;
+    height: max-content;
+    background-color: #007b50;
+    color: #ffffff;
+}
+.main9{
+    width: max-content;
+    display: flex;
+    margin: auto;
+    gap: 150px;
+    text-align: center;
+    padding: 40px;
+    border-bottom: 0.2px solid #7A7A7A;
+    
+}
+.icon3 h3{
+    color: white;
+    font-size: 18px;
+    padding-top: 20px;
+}
+.icon3 p{
+    color: white;
+    padding-top: 10px;
+}
+.footer-middle{
+    width: max-content;
+    display: flex;
+    margin: auto;
+    gap: 80px;
+    padding-block: 80px;
+    border-bottom: 0.2px solid #7A7A7A;
+}
+.footer-middle2{
+    width: 450px;
+}
+.contact{
+    display: flex;
+    gap: 40px;
+    font-size: 14px;
+    align-items: center;
+   margin-top: 40px;
+}
+.contact p:hover{
+    color:#f06856;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.contact svg:hover{
+    color:#f06856;
+    fill: #f06856;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.contact1{
+    padding-top: 15px;
+    align-items: center; 
+}
+.contact1 svg:hover{
+    fill: #f06856;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.rishi-icon{
+   fill: #ffffff;
+}
+.footer-tabs ul{
+    list-style: none;
+    line-height: 40px;
+
+}
+.footer-tabs li:hover{
+    color: #f06856;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+.footer-middle2 p{
+line-height: 30px;
+padding-top: 20px;
+}
+.footer-tabs{
+    list-style: none;
+    line-height: 40px;
+
+}
+.size{
+    font-size: 20px;
+    font-weight: 900;
+    font-family: 'Montserrat', sans-serif;
+}
+.end{
+    display: flex;
+    justify-content: center;
+    gap: 31%;
+    padding-block: 40px;
+}
+.end-right ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+

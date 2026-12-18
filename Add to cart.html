@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Add to Cart Example</title>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    .logo{    color: #000;
+    text-align: center;
+    font-Weight: 600;
+    font-Size: 40px;}
+    .main2{
+    width: 100%;
+    height: max-content;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding-top: 50px;
+}
+.cards{
+    width: 263px;
+    height: 270px;
+    background-color: #ffffff;
+    border-radius: 16px;
+}
+.card-text{
+    /* padding: 24px 0 0 24px; */
+    text-align: center;
+}
+.card-text p{
+    font-size: 12px;
+    margin-bottom: 8px;
+    font-family: 'Lato', sans-serif;
+    color: #333333;
+}
+.doller{
+    color: #878787;
+    font-size: 16px;
+    font-family: 'Lato', sans-serif;
+    margin-right: 5px;
+    /* margin-top: 10px; */
+    
+}
+.dollr{
+    color: #333333;
+    font-size: 20px;
+    font-family: 'Lato', sans-serif;
+    /* margin-top: 10px; */
+}
+.btn1 button{
+    background-color:#EF6755;
+    padding: 14px 20px;
+    border: none;
+    color: white;
+    font-size: 12px;
+    border-radius: 4px;
+}
+.btn1{
+    margin-block: 20px;
+    display: flex;
+   justify-content: space-around;
+}
+.btn2 button{
+    background-color:#E9E6ED;
+    padding: 9.888px 16px;
+    border: none;
+    color: #515151;
+    font-weight: 700;
+    font-size: 16px;
+    font-family: 'Lato', sans-serif;
+    margin-top: 16px;
+    border-radius: 4px;
+}
+.btn2{
+    margin-block: 20px;
+}
+    .logo1{background-color: #f2f6f7;    padding: 10px 0 10px 0;}
+    /* .product { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; } */
+    .cart { margin-top: 170px; border-top: 2px solid #000; padding-top: 10px; }
+    button { padding: 5px 10px; cursor: pointer; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+    .total{ margin-top: 20px;}
+</style>
+</head>
+<body>      
+<div class="logo1">
+<h2 class="logo">Products</h2>
+</div>
+<div id="product-list">
+    <div class="product">
+        <div class="main2">
+            <div class="cards">
+                <img src="https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2021/12/brocolli-768x768.png" alt="" style="height: 263px; width: 270px;">
+                <div class="card-text">
+                <p>VEGETABLE</p> 
+                <h3>Brocolli</h3>
+                <span class="dollr">Price: ₹200 kg</span>
+                <div class="btn1">
+                <button type="submit" onclick="addToCart('Product A', 200)">Add to card</button>
+                <button type="submit" onclick="removeToCart('Product A')">Remove to card</button>
+                </div>
+                </div>
+            </div>
+            <div class="cards">
+                <img src="https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2021/12/spanich.png" alt="" style="height: 263px; width: 270px;">
+                <div class="card-text">
+                <p>VEGETABLE</p>     
+                <h3>Farm fresh spaniche</h3>
+                <span class="dollr">Price: ₹100 kg</span>
+                <div class="btn1">
+                <button type="submit" onclick="addToCart('Product B', 100)" >Add to card</button>
+                <button type="submit" onclick="removeToCart('Product B')">Remove to card</button>
+                </div>
+                </div>
+        </div>
+         <div class="cards">
+                <img src="https://rishidemos.com/grocery-store/wp-content/uploads/sites/85/2021/12/Kiwi-768x768.png" alt="" style="height: 263px; width: 270px;">
+                <div class="card-text">
+                <p>FRUIT</p> 
+                <h3>Kiwi</h3>
+                <span class="dollr">Price: ₹250 kg</span>
+                <div class="btn1">
+                <button type="submit" onclick="addToCart('Product C', 250)">Add to card</button>
+                <button type="submit" onclick="removeToCart('Product C')">Remove to card</button>
+                </div>
+                </div>
+            </div>
+            <div class="cards">
+                <img src="Assets/Apple.jpeg" alt="" style="height: 263px; width: 270px;">
+                <div class="card-text">
+                <p>FRUIT</p>     
+                <h3>Apple</h3>
+                <span class="dollr">Price: ₹150 kg</span>
+                <div class="btn1">
+                <button type="submit" onclick="addToCart('Product D', 150)" >Add to card</button>
+                <button type="submit" onclick="removeToCart('Product D')">Remove to card</button>
+                </div>
+                </div>
+        </div>
+</div>
+<div>
+<div class="cart">
+    <h2>Shopping Cart</h2>
+    <table id="cart-table">
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Price (₹)</th>
+                <th>Quantity</th>
+                <th>Total (₹)</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="cart-body">
+            <tr><td colspan="5">Cart is empty</td></tr>
+        </tbody>
+    </table>
+    <h3 id="cart-total" class="total">Grand Total: ₹0</h3>
+</div>
+</div>
+
+<script>
+    // Cart array to store items
+    let cart = [];
+
+    // Add item to cart
+    function addToCart(name, price) {
+        // Check if item already exists in cart
+        const existingItem = cart.find(item => item.name === name);
+        if (existingItem) {
+            existingItem.quantity++;
+        } else {
+            cart.push({ name, price, quantity: 1 });
+        }
+        renderCart();
+    }
+    
+    // remove to card
+    function removeToCart(name, price) {
+        // Check if item already exists in cart
+        const existingItem = cart.find(item => item.name === name);
+        if (existingItem) {
+            existingItem.quantity--;
+            // if (existingItem.quantity <=0){
+            //   card = card.filter(item => item.name !== name);
+            // }
+        }
+
+        else {
+            // cart.push({ name, price, quantity: 1  });
+            card = card.filter(item => item.name !== name);
+        }
+        renderCart();
+    }
+
+    // Remove item from cart
+    function removeFromCart(name) {
+        cart = cart.filter(item => item.name !== name);
+        renderCart();
+    }
+
+    // Render cart table
+    function renderCart() {
+        const cartBody = document.getElementById('cart-body');
+        cartBody.innerHTML = '';
+
+        if (cart.length === 0) {
+            cartBody.innerHTML = '<tr><td colspan="5">Cart is empty</td></tr>';
+            document.getElementById('cart-total').textContent = 'Grand Total: ₹0';
+            return;
+        }
+
+        let grandTotal = 0;
+        cart.forEach(item => {
+            const total = item.price * item.quantity;
+            grandTotal += total;
+
+            const row = `<tr>
+                <td>${item.name}</td>
+                <td>${item.price}</td>
+                <td>${item.quantity}</td>
+                <td>${total}</td>
+                <td><button onclick="removeFromCart('${item.name}')">Remove</button></td>
+            </tr>`;
+            cartBody.innerHTML += row;
+        });
+
+        document.getElementById('cart-total').textContent = `Grand Total: ₹${grandTotal}`;
+    }
+</script>
+
+</body>
+</html>

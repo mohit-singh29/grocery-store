@@ -1,0 +1,5 @@
+
+window.addEventListener('scroll', function(){
+    var demo_info_btns = document.querySelector(".demo-info-btns");
+    demo_info_btns.classList.toggle("sticky-btn", window.scrollY > 300);
+})
