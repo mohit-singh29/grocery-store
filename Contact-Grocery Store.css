@@ -570,3 +570,141 @@ img, video, iframe { max-width: 100%; }
   nav .tabs li, nav .tabs a { font-size: 12px !important; }
   .main2, .main3, .main4, .main5 { gap: 10px !important; }
 }
+
+/* Final mobile header + hero correction */
+@media (max-width: 600px) {
+  nav {
+    position: relative !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    width: 100% !important;
+    height: 76px !important;
+    min-height: 76px !important;
+    padding: 10px 18px !important;
+    margin: 0 !important;
+    gap: 8px !important;
+    z-index: 1000 !important;
+    background: #fff !important;
+  }
+  nav .logo {
+    display: flex !important;
+    flex: 0 1 auto !important;
+    width: auto !important;
+    max-width: calc(100% - 60px) !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    margin: 0 !important;
+  }
+  nav .logo img { width: 38px !important; height: 40px !important; flex: 0 0 38px; }
+  nav .logo h2, nav .left h2 {
+    margin: 0 !important;
+    font-size: clamp(21px, 6vw, 27px) !important;
+    line-height: 1.1 !important;
+    white-space: nowrap !important;
+  }
+  nav .right {
+    position: static !important;
+    display: block !important;
+    flex: 0 0 38px !important;
+    width: 38px !important;
+    max-width: 38px !important;
+    height: 40px !important;
+    margin: 0 !important;
+  }
+  nav #menu {
+    display: block !important;
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    opacity: 0 !important;
+    overflow: hidden !important;
+  }
+  nav .toggle {
+    display: flex !important;
+    position: absolute !important;
+    top: 50% !important;
+    right: 16px !important;
+    transform: translateY(-50%) !important;
+    width: 38px !important;
+    height: 38px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #ed705f !important;
+    cursor: pointer !important;
+    z-index: 1003 !important;
+  }
+  nav .toggle .open { display: inline-flex !important; }
+  nav .toggle .close { display: none !important; }
+  nav #menu:checked + .toggle .open { display: none !important; }
+  nav #menu:checked + .toggle .close { display: inline-flex !important; }
+  nav .right .tabs {
+    display: none !important;
+    position: absolute !important;
+    top: calc(100% - 1px) !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: calc(100vh - 120px) !important;
+    overflow-y: auto !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 8px 18px 14px !important;
+    background: #fff !important;
+    box-shadow: 0 8px 18px rgba(0,0,0,.12) !important;
+    z-index: 1002 !important;
+  }
+  nav #menu:checked ~ .tabs { display: flex !important; }
+  nav .right .tabs li {
+    display: block !important;
+    width: 100% !important;
+    padding: 11px 4px !important;
+    border-bottom: 1px solid #eee !important;
+    text-align: left !important;
+    font-size: 15px !important;
+  }
+  nav .right .tabs li a { display: flex !important; align-items: center !important; gap: 8px; }
+  nav .right .tabs .contact-drpdwn, nav .right .tabs .doller-drpdwn { display: none !important; }
+  nav .right .tabs .icon2 { margin: 0 0 0 8px !important; }
+  .backround {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    background-position: 70% center !important;
+    background-size: cover !important;
+  }
+  .backround-text {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 42px 18px 44px !important;
+    text-align: center !important;
+  }
+  .backround-text span { font-size: 14px !important; letter-spacing: 1px !important; }
+  .backround-text h1, .backround-text h2 {
+    width: 100% !important;
+    margin: 14px 0 !important;
+    font-size: clamp(32px, 9vw, 42px) !important;
+    line-height: 1.12 !important;
+  }
+  .backround-text p {
+    max-width: 420px !important;
+    margin: 12px auto 0 !important;
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+  }
+  .backround-text br { display: none !important; }
+}
+@media (max-width: 380px) {
+  nav { padding-inline: 12px !important; }
+  nav .logo { gap: 7px !important; }
+  nav .logo img { width: 34px !important; height: 36px !important; flex-basis: 34px; }
+  nav .logo h2, nav .left h2 { font-size: 21px !important; }
+}
