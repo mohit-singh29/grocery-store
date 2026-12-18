@@ -87,6 +87,26 @@
     table { width: 100%; border-collapse: collapse; margin-top: 10px; }
     th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
     .total{ margin-top: 20px;}
+
+    /* Responsive cart page */
+    @media (max-width: 700px) {
+      body { margin: 10px; }
+      .logo { font-size: 30px; }
+      .main2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding-top: 24px; }
+      .cards { width: 100%; height: auto; min-width: 0; }
+      .cards img { width: 100% !important; height: auto !important; aspect-ratio: 1 / 1; object-fit: cover; }
+      .card-text { padding: 10px 6px; }
+      .card-text h3 { font-size: 16px; }
+      .dollr { font-size: 15px; }
+      .btn1 { flex-direction: column; gap: 8px; }
+      .btn1 button { width: 100%; padding: 10px 6px; }
+      .cart { margin-top: 40px; overflow-x: auto; }
+      table { min-width: 520px; }
+    }
+    @media (max-width: 380px) {
+      .main2 { grid-template-columns: 1fr; }
+    }
+
 </style>
 </head>
 <body>      
