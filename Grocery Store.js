@@ -9,10 +9,12 @@
 
     var slider = document.getElementById("slider");
     function slideRight2() {
-        slider2.scrollLeft +=300;
+        var slider2 = document.getElementById("slider2");
+        if (slider2) slider2.scrollLeft += 300;
     }
     function slideLeft2() {
-        slider2.scrollLeft -=300;
+        var slider2 = document.getElementById("slider2");
+        if (slider2) slider2.scrollLeft -= 300;
     }
 
 
