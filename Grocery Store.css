@@ -1380,3 +1380,94 @@ p, h1, h2, h3, h4, a, li, span { overflow-wrap: anywhere; }
   .backround { min-height: 520px; }
   .backround-text { padding: 48px 18px 42px !important; }
 }
+
+
+/* Product action icons: keep hover interaction on desktop */
+@media (min-width: 768px) {
+  .cards .shoping { opacity: 0; visibility: hidden; transition: opacity .25s ease, visibility .25s ease; }
+  .cards:hover .shoping { opacity: 1; visibility: visible; }
+  .cards .shoping span { opacity: 1; }
+}
+
+/* Compact product carousel and always-visible actions on touch screens */
+@media (max-width: 767px) {
+  .text1 { padding: 46px 18px 0 !important; }
+  .text1 h2 { font-size: 30px !important; line-height: 1.2 !important; }
+  .text1 p { max-width: 340px; margin: 12px auto 0 !important; padding: 0 8px; font-size: 16px !important; line-height: 1.5 !important; }
+  .m {
+    width: calc(100% - 32px) !important;
+    max-width: 420px;
+    margin: 0 auto !important;
+    overflow: hidden !important;
+  }
+  .main2 {
+    width: 100% !important;
+    height: auto !important;
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: stretch !important;
+    gap: 16px !important;
+    padding: 30px 0 24px !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 0;
+    -webkit-overflow-scrolling: touch;
+  }
+  .main2 .cards {
+    position: relative !important;
+    flex: 0 0 min(270px, calc(100vw - 64px)) !important;
+    width: min(270px, calc(100vw - 64px)) !important;
+    min-width: 0 !important;
+    height: auto !important;
+    align-self: stretch;
+    overflow: hidden;
+    scroll-snap-align: start;
+    border-radius: 14px;
+  }
+  .main2 .cards > img {
+    display: block;
+    width: 100% !important;
+    height: 190px !important;
+    max-height: 190px !important;
+    object-fit: cover !important;
+    border-radius: 14px 14px 0 0;
+  }
+  .main2 .card-text {
+    position: relative;
+    padding: 15px 15px 18px !important;
+    min-height: 105px;
+    text-align: left !important;
+  }
+  .main2 .card-text h3 { font-size: 13px !important; line-height: 1.4 !important; margin: 0 0 5px !important; }
+  .main2 .card-text p { font-size: 16px !important; line-height: 1.35 !important; margin: 0 0 9px !important; white-space: normal !important; }
+  .main2 .doller { font-size: 13px !important; }
+  .main2 .dollr { font-size: 20px !important; }
+  .main2 .shoping {
+    position: absolute !important;
+    top: 10px !important;
+    right: 10px !important;
+    bottom: auto !important;
+    left: auto !important;
+    display: flex !important;
+    gap: 7px !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    z-index: 2;
+  }
+  .main2 .shoping span {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    padding: 6px !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    background: #fff !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  }
+  .main2 .shoping svg { width: 18px !important; height: 18px !important; }
+  .btnleft, .btnright { display: none !important; }
+  .btn-first { padding: 30px 0 55px !important; }
+}
