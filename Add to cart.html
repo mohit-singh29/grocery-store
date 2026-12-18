@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Add to Cart Example</title>
 <style>
     *{
@@ -91,6 +92,7 @@
 <body>      
 <div class="logo1">
 <h2 class="logo">Products</h2>
+<p style="text-align:center;margin-top:8px;"><a href="./Shop-Grocery%20Store.html">Back to Shop</a> | <a href="./Grocery%20Store.html">Home</a></p>
 </div>
 <div id="product-list">
     <div class="product">
@@ -102,8 +104,8 @@
                 <h3>Brocolli</h3>
                 <span class="dollr">Price: ₹200 kg</span>
                 <div class="btn1">
-                <button type="submit" onclick="addToCart('Product A', 200)">Add to card</button>
-                <button type="submit" onclick="removeToCart('Product A')">Remove to card</button>
+                <button type="submit" onclick="addToCart('Product A', 200)">Add to cart</button>
+                <button type="submit" onclick="removeToCart('Product A')">Remove one</button>
                 </div>
                 </div>
             </div>
@@ -114,8 +116,8 @@
                 <h3>Farm fresh spaniche</h3>
                 <span class="dollr">Price: ₹100 kg</span>
                 <div class="btn1">
-                <button type="submit" onclick="addToCart('Product B', 100)" >Add to card</button>
-                <button type="submit" onclick="removeToCart('Product B')">Remove to card</button>
+                <button type="submit" onclick="addToCart('Product B', 100)" >Add to cart</button>
+                <button type="submit" onclick="removeToCart('Product B')">Remove one</button>
                 </div>
                 </div>
         </div>
@@ -126,8 +128,8 @@
                 <h3>Kiwi</h3>
                 <span class="dollr">Price: ₹250 kg</span>
                 <div class="btn1">
-                <button type="submit" onclick="addToCart('Product C', 250)">Add to card</button>
-                <button type="submit" onclick="removeToCart('Product C')">Remove to card</button>
+                <button type="submit" onclick="addToCart('Product C', 250)">Add to cart</button>
+                <button type="submit" onclick="removeToCart('Product C')">Remove one</button>
                 </div>
                 </div>
             </div>
@@ -138,8 +140,8 @@
                 <h3>Apple</h3>
                 <span class="dollr">Price: ₹150 kg</span>
                 <div class="btn1">
-                <button type="submit" onclick="addToCart('Product D', 150)" >Add to card</button>
-                <button type="submit" onclick="removeToCart('Product D')">Remove to card</button>
+                <button type="submit" onclick="addToCart('Product D', 150)" >Add to cart</button>
+                <button type="submit" onclick="removeToCart('Product D')">Remove one</button>
                 </div>
                 </div>
         </div>
@@ -182,20 +184,19 @@
     }
     
     // remove to card
-    function removeToCart(name, price) {
-        // Check if item already exists in cart
+    function removeToCart(name) {
         const existingItem = cart.find(item => item.name === name);
-        if (existingItem) {
-            existingItem.quantity--;
-            // if (existingItem.quantity <=0){
-            //   card = card.filter(item => item.name !== name);
-            // }
+
+        // Do nothing when the product is not in the cart.
+        if (!existingItem) return;
+
+        existingItem.quantity--;
+
+        // Remove the row when its quantity reaches zero.
+        if (existingItem.quantity <= 0) {
+            cart = cart.filter(item => item.name !== name);
         }
 
-        else {
-            // cart.push({ name, price, quantity: 1  });
-            card = card.filter(item => item.name !== name);
-        }
         renderCart();
     }
 
