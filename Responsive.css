@@ -124,7 +124,7 @@ button, .btn1 button, .btn2 button, .btn-first button, .btn-same button { min-he
 
 /* Shop page: 2-up product layout on phones, 2–3 on tablets, fluid desktop. */
 @media (min-width: 601px) {
-  body:has(.main2 .cards) .main2 {
+  body:has(.main2 .btn1) .main2 {
     display: grid !important;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)) !important;
     width: min(100%, 1240px) !important;
@@ -132,8 +132,8 @@ button, .btn1 button, .btn2 button, .btn-first button, .btn-same button { min-he
     padding-inline: clamp(18px, 3vw, 36px) !important;
     gap: clamp(16px, 2vw, 28px) !important;
   }
-  body:has(.main2 .cards) .main2 .cards { width: 100% !important; min-width: 0 !important; }
-  body:has(.main2 .cards) .main2 .cards > img {
+  body:has(.main2 .btn1) .main2 .cards { width: 100% !important; min-width: 0 !important; }
+  body:has(.main2 .btn1) .main2 .cards > img {
     display: block;
     width: 100% !important;
     height: auto !important;
@@ -142,7 +142,7 @@ button, .btn1 button, .btn2 button, .btn-first button, .btn-same button { min-he
   }
 }
 @media (max-width: 600px) {
-  body:has(.main2 .cards) .main2 {
+  body:has(.main2 .btn1) .main2 {
     display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     width: 100% !important;
@@ -150,20 +150,20 @@ button, .btn1 button, .btn2 button, .btn-first button, .btn-same button { min-he
     gap: 12px !important;
     overflow: visible !important;
   }
-  body:has(.main2 .cards) .main2 .cards { width: 100% !important; min-width: 0 !important; }
-  body:has(.main2 .cards) .main2 .cards > img {
+  body:has(.main2 .btn1) .main2 .cards { width: 100% !important; min-width: 0 !important; }
+  body:has(.main2 .btn1) .main2 .cards > img {
     display: block;
     width: 100% !important;
     height: auto !important;
     aspect-ratio: 1 / 1;
     object-fit: cover !important;
   }
-  body:has(.main2 .cards) .main2 .card-text { padding: 12px 9px !important; }
-  body:has(.main2 .cards) .main2 .cards h3 { font-size: clamp(13px, 3.7vw, 16px) !important; line-height: 1.35 !important; }
-  body:has(.main2 .cards) .main2 .cards p { font-size: 12px !important; line-height: 1.4 !important; }
-  body:has(.main2 .cards) .main2 .dollr { font-size: 16px !important; }
-  body:has(.main2 .cards) .main2 .btn1 { flex-wrap: wrap; gap: 7px; margin-block: 10px !important; }
-  body:has(.main2 .cards) .main2 .btn1 button { width: 100%; padding: 10px 6px !important; }
+  body:has(.main2 .btn1) .main2 .card-text { padding: 12px 9px !important; }
+  body:has(.main2 .btn1) .main2 .cards h3 { font-size: clamp(13px, 3.7vw, 16px) !important; line-height: 1.35 !important; }
+  body:has(.main2 .btn1) .main2 .cards p { font-size: 12px !important; line-height: 1.4 !important; }
+  body:has(.main2 .btn1) .main2 .dollr { font-size: 16px !important; }
+  body:has(.main2 .btn1) .main2 .btn1 { flex-wrap: wrap; gap: 7px; margin-block: 10px !important; }
+  body:has(.main2 .btn1) .main2 .btn1 button { width: 100%; padding: 10px 6px !important; }
 }
 
 /* Standalone Add to Cart page and its cart table. */
